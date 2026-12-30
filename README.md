@@ -58,3 +58,7 @@ python test_gestos.py
 - Otro programa que use la cámara, como una videollamada, puede impedir que abra.
 
 Hecho con [MediaPipe](https://ai.google.dev/edge/mediapipe/solutions/vision/gesture_recognizer) y OpenCV.
+
+## Licencia
+
+[MIT](LICENSE). El modelo de Google y MediaPipe tienen su propia licencia.

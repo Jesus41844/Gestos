@@ -1,0 +1,5 @@
+.venv/
+__pycache__/
+
+# Modelo de Google: se descarga aparte (ver README)
+*.task
